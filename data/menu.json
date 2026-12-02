@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T18:45:49.886Z",
+  "lastUpdated": "2026-12-02T02:09:23.095Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -282,7 +282,7 @@
         },
         {
           "id": "mash-potatoes",
-          "name": "Mash Potatoes",
+          "name": "Mash Potatoes/Gravy",
           "icon": "fas fa-bowl-food",
           "active": true
         },
@@ -290,25 +290,25 @@
           "id": "green-beans",
           "name": "Gravy",
           "icon": "fas fa-bowl-food",
-          "active": true
+          "active": false
         },
         {
           "id": "grits-home-made-and-creamy",
           "name": "Grits Home made and creamy",
           "icon": "fas fa-bowl-food",
-          "active": true
+          "active": false
         },
         {
           "id": "white-rice",
           "name": "White Rice",
           "icon": "fas fa-bowl-rice",
-          "active": true
+          "active": false
         },
         {
           "id": "cabbage",
           "name": "Cabbage",
           "icon": "fas fa-bowl-food",
-          "active": true
+          "active": false
         },
         {
           "id": "coleslaw",
