@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T01:39:14.617Z",
+  "lastUpdated": "2026-12-03T22:03:46.292Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -282,7 +282,7 @@
         },
         {
           "id": "mash-potatoes",
-          "name": "Mash Potatoes",
+          "name": "Mash Potatoes/Gravy",
           "icon": "fas fa-bowl-food",
           "active": true
         },
