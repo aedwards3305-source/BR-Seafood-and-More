@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:52:16.026Z",
+  "lastUpdated": "2026-12-09T20:54:19.064Z",
   "events": [
     {
       "id": "all-you-can-eat-fish-fry",
@@ -71,7 +71,7 @@
       "description": "Fun, Food, and Entertainment",
       "icon": "fas fa-cake-candles",
       "featured": false,
-      "active": true
+      "active": false
     },
     {
       "id": "langdon-street-fest",
@@ -83,7 +83,7 @@
       "description": "Fun, Food, and  Entertainment",
       "icon": "fas fa-people-group",
       "featured": false,
-      "active": true
+      "active": false
     },
     {
       "id": "seafood-boil",
