@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T22:04:16.408Z",
+  "lastUpdated": "2026-12-09T23:12:58.623Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -296,7 +296,7 @@
           "id": "grits-home-made-and-creamy",
           "name": "Grits Home made and creamy",
           "icon": "fas fa-bowl-food",
-          "active": true
+          "active": false
         },
         {
           "id": "white-rice",
