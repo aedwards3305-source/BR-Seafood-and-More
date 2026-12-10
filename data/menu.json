@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T17:14:40.210Z",
+  "lastUpdated": "2026-12-10T22:30:38.021Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -288,7 +288,7 @@
         },
         {
           "id": "fried-potatoes-and-onions",
-          "name": "Fried Potatoes and Onions",
+          "name": "Fried Potatoes ,  Green Peppers and Onions",
           "icon": "fas fa-bowl-food",
           "active": true
         },
@@ -357,10 +357,10 @@
         },
         {
           "id": "dirty-cabbage",
-          "name": "Dirty Cabbage/Sausage",
-          "icon": "fas fa-bowl-food",
-          "active": false,
-          "price": 5
+          "name": "6 pcs  BBQ Chicken Wingettes",
+          "icon": "fas fa-plate-wheat",
+          "active": true,
+          "price": 14
         },
         {
           "id": "macaroni-and-cheese",
