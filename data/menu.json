@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T23:14:12.437Z",
+  "lastUpdated": "2026-12-10T14:54:27.869Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -283,6 +283,12 @@
         {
           "id": "mash-potatoes",
           "name": "Mash Potatoes/Gravy",
+          "icon": "fas fa-bowl-food",
+          "active": true
+        },
+        {
+          "id": "fried-potatoes-and-onions",
+          "name": "Fried Potatoes and Onions",
           "icon": "fas fa-bowl-food",
           "active": true
         },
