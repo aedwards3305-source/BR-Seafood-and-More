@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-11T06:05:31.763Z",
+  "lastUpdated": "2026-12-11T06:54:10.239Z",
   "settings": {
     "sidesIncluded": 2,
-    "extraSidePrice": 4,
-    "menuNote": "Extra sides available for $4 each. Prices subject to change. Ask about our daily specials!"
+    "extraSidePrice": 3,
+    "menuNote": "Extra sides available for $3 each. Prices subject to change. Ask about our daily specials!"
   },
   "categories": [
     {
@@ -126,30 +126,20 @@
           "id": "chili-cheese-hot-dog-with-fries",
           "name": "Chili with Corn Bread",
           "icon": "fas fa-bowl-food",
-          "active": true,
+          "active": false,
           "description": "Home made Chili freshly made with just enough spice",
           "price": 12,
-          "featured": true,
+          "featured": false,
           "badgeText": ""
         },
         {
           "id": "snacker-6-pcs-shrimp-with-fries-only",
           "name": "Shrimp Gumbo with Corn bread",
           "icon": "fas fa-bowl-food",
-          "active": true,
+          "active": false,
           "description": "Home made Gumbo Louisiana  style just enough kick",
           "price": 16,
-          "featured": true,
-          "badgeText": ""
-        },
-        {
-          "id": "3-pcs-of-bbq-chicken-w-2-sides",
-          "name": "Seafood Boil",
-          "icon": "fas fa-shrimp",
-          "active": true,
-          "description": "Shrimp, Sausage, Potatoes and More spiced just right",
-          "price": 32,
-          "featured": true,
+          "featured": false,
           "badgeText": ""
         },
         {
@@ -239,6 +229,16 @@
           "active": false,
           "description": "golden fried hand breaded",
           "price": 14,
+          "featured": false,
+          "badgeText": ""
+        },
+        {
+          "id": "3-pcs-of-bbq-chicken-w-2-sides",
+          "name": "Seafood Boil",
+          "icon": "fas fa-shrimp",
+          "active": false,
+          "description": "Shrimp, Sausage, Potatoes and More spiced just right",
+          "price": 32,
           "featured": false,
           "badgeText": ""
         }
@@ -361,6 +361,27 @@
           "icon": "fas fa-plate-wheat",
           "active": true,
           "price": 14
+        },
+        {
+          "id": "seafood-boil-hot-and-spicey",
+          "name": "Seafood Boil Hot and Spicey",
+          "icon": "fas fa-shrimp",
+          "active": true,
+          "price": 32
+        },
+        {
+          "id": "shrimp-gumbo-w-cornbread",
+          "name": "Shrimp Gumbo W/Cornbread",
+          "icon": "fas fa-bowl-food",
+          "active": true,
+          "price": 16
+        },
+        {
+          "id": "chili-homemade-w-cornbread",
+          "name": "Chili  Homemade W/Cornbread",
+          "icon": "fas fa-bowl-food",
+          "active": true,
+          "price": 12
         },
         {
           "id": "macaroni-and-cheese",
