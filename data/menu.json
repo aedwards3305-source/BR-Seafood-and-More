@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T06:54:10.239Z",
+  "lastUpdated": "2026-12-11T07:01:15.926Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -124,12 +124,12 @@
         },
         {
           "id": "chili-cheese-hot-dog-with-fries",
-          "name": "Chili with Corn Bread",
-          "icon": "fas fa-bowl-food",
-          "active": false,
-          "description": "Home made Chili freshly made with just enough spice",
-          "price": 12,
-          "featured": false,
+          "name": "6 Pc BBQ Wingettes",
+          "icon": "fas fa-plate-wheat",
+          "active": true,
+          "description": "a sweet/Spicy sauce  w/2 reg side dishes",
+          "price": 14,
+          "featured": true,
           "badgeText": ""
         },
         {
@@ -288,7 +288,7 @@
         },
         {
           "id": "fried-potatoes-and-onions",
-          "name": "Fried Potatoes ,  Green Peppers and Onions",
+          "name": "Fried Potatoes ,  Onions and Green Peppers",
           "icon": "fas fa-bowl-food",
           "active": true
         },
@@ -354,13 +354,6 @@
           "icon": "fas fa-plate-wheat",
           "active": true,
           "price": 10
-        },
-        {
-          "id": "dirty-cabbage",
-          "name": "6 pcs  BBQ Chicken Wingettes",
-          "icon": "fas fa-plate-wheat",
-          "active": true,
-          "price": 14
         },
         {
           "id": "seafood-boil-hot-and-spicey",
