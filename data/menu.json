@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T07:15:36.184Z",
+  "lastUpdated": "2026-12-11T22:51:03.601Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -103,16 +103,6 @@
           "badgeText": ""
         },
         {
-          "id": "shrimp-gumbo-over-rice",
-          "name": "(2) Pork Chops",
-          "icon": "fas fa-plate-wheat",
-          "active": true,
-          "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
-          "price": 16,
-          "featured": false,
-          "badgeText": ""
-        },
-        {
           "id": "chili-cheese-hot-dog-with-fries-only",
           "name": "BBQ Ribs",
           "icon": "fas fa-plate-wheat",
@@ -130,6 +120,16 @@
           "description": "a sweet/Spicy sauce  w/2 reg side dishes",
           "price": 14,
           "featured": true,
+          "badgeText": ""
+        },
+        {
+          "id": "shrimp-gumbo-over-rice",
+          "name": "(2) Pork Chops",
+          "icon": "fas fa-plate-wheat",
+          "active": false,
+          "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
+          "price": 16,
+          "featured": false,
           "badgeText": ""
         },
         {
