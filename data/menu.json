@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:51:03.601Z",
+  "lastUpdated": "2026-12-13T02:43:07.275Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -56,7 +56,7 @@
           "id": "catfish-2pc",
           "name": "( 2 Pc ) Golden Fried Catfish Fillets w/2 regular sides",
           "icon": "fas fa-fish",
-          "active": true,
+          "active": false,
           "description": "2 pieces of golden fried catfish fillet comes with 2 regular sides",
           "price": 16,
           "featured": false,
