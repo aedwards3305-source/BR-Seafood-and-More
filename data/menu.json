@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T02:43:07.275Z",
+  "lastUpdated": "2026-12-14T23:33:19.737Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -56,19 +56,9 @@
           "id": "catfish-2pc",
           "name": "( 2 Pc ) Golden Fried Catfish Fillets w/2 regular sides",
           "icon": "fas fa-fish",
-          "active": false,
+          "active": true,
           "description": "2 pieces of golden fried catfish fillet comes with 2 regular sides",
           "price": 16,
-          "featured": false,
-          "badgeText": ""
-        },
-        {
-          "id": "6-pcs-golden-fried-oysters-with-2-regular-sides",
-          "name": "(6 pcs) Golden Fried Oysters w/2  regular sides",
-          "icon": "fas fa-fish",
-          "active": true,
-          "description": "Hand Breaded Golden Fried",
-          "price": 20,
           "featured": false,
           "badgeText": ""
         },
@@ -103,10 +93,20 @@
           "badgeText": ""
         },
         {
+          "id": "6-pcs-golden-fried-oysters-with-2-regular-sides",
+          "name": "(6 pcs) Golden Fried Oysters w/2  regular sides",
+          "icon": "fas fa-fish",
+          "active": false,
+          "description": "Hand Breaded Golden Fried",
+          "price": 20,
+          "featured": false,
+          "badgeText": ""
+        },
+        {
           "id": "chili-cheese-hot-dog-with-fries-only",
           "name": "BBQ Ribs",
           "icon": "fas fa-plate-wheat",
-          "active": true,
+          "active": false,
           "description": "4 Bones Tender Pork Ribs with BBQ Sauce comes with 2 regular Sides",
           "price": 14,
           "featured": false,
@@ -116,10 +116,10 @@
           "id": "chili-cheese-hot-dog-with-fries",
           "name": "6 Pc BBQ Wingettes",
           "icon": "fas fa-plate-wheat",
-          "active": true,
+          "active": false,
           "description": "a sweet/Spicy sauce  w/2 reg side dishes",
           "price": 14,
-          "featured": true,
+          "featured": false,
           "badgeText": ""
         },
         {
@@ -293,6 +293,12 @@
           "active": true
         },
         {
+          "id": "coleslaw",
+          "name": "Green Beans",
+          "icon": "fas fa-seedling",
+          "active": true
+        },
+        {
           "id": "green-beans",
           "name": "Gravy",
           "icon": "fas fa-bowl-food",
@@ -314,12 +320,6 @@
           "id": "cabbage",
           "name": "Cabbage",
           "icon": "fas fa-bowl-food",
-          "active": false
-        },
-        {
-          "id": "coleslaw",
-          "name": "Green Beans",
-          "icon": "fas fa-seedling",
           "active": false
         },
         {
@@ -380,7 +380,7 @@
           "id": "macaroni-and-cheese",
           "name": "Macaroni and Cheese",
           "icon": "fas fa-bowl-food",
-          "active": false,
+          "active": true,
           "price": 5
         }
       ]
