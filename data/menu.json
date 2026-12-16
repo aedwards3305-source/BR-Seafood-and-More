@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T23:33:19.737Z",
+  "lastUpdated": "2026-12-16T15:39:07.144Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -370,18 +370,18 @@
           "price": 16
         },
         {
-          "id": "chili-homemade-w-cornbread",
-          "name": "Chili  Homemade W/Cornbread",
-          "icon": "fas fa-bowl-food",
-          "active": true,
-          "price": 12
-        },
-        {
           "id": "macaroni-and-cheese",
           "name": "Macaroni and Cheese",
           "icon": "fas fa-bowl-food",
           "active": true,
           "price": 5
+        },
+        {
+          "id": "chili-homemade-w-cornbread",
+          "name": "Chili  Homemade W/Cornbread",
+          "icon": "fas fa-bowl-food",
+          "active": false,
+          "price": 12
         }
       ]
     }
