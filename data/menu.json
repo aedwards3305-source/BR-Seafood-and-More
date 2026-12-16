@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:56:38.876Z",
+  "lastUpdated": "2026-12-16T16:57:44.008Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -93,6 +93,16 @@
           "badgeText": ""
         },
         {
+          "id": "shrimp-gumbo-over-rice",
+          "name": "(2) Pork Chops",
+          "icon": "fas fa-plate-wheat",
+          "active": true,
+          "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
+          "price": 16,
+          "featured": false,
+          "badgeText": ""
+        },
+        {
           "id": "6-pcs-golden-fried-oysters-with-2-regular-sides",
           "name": "(6 pcs) Golden Fried Oysters w/2  regular sides",
           "icon": "fas fa-fish",
@@ -119,16 +129,6 @@
           "active": false,
           "description": "a sweet/Spicy sauce  w/2 reg side dishes",
           "price": 14,
-          "featured": false,
-          "badgeText": ""
-        },
-        {
-          "id": "shrimp-gumbo-over-rice",
-          "name": "(2) Pork Chops",
-          "icon": "fas fa-plate-wheat",
-          "active": false,
-          "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
-          "price": 16,
           "featured": false,
           "badgeText": ""
         },
