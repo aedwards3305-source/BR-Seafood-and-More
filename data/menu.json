@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T17:02:00.647Z",
+  "lastUpdated": "2026-12-16T20:21:54.362Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -300,7 +300,7 @@
         },
         {
           "id": "green-beans",
-          "name": "Gravy",
+          "name": "Rice/Gravy",
           "icon": "fas fa-bowl-food",
           "active": false
         },
