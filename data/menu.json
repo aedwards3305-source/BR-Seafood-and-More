@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:21:54.362Z",
+  "lastUpdated": "2026-12-17T17:15:27.054Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -302,7 +302,7 @@
           "id": "green-beans",
           "name": "Rice/Gravy",
           "icon": "fas fa-bowl-food",
-          "active": false
+          "active": true
         },
         {
           "id": "grits-home-made-and-creamy",
