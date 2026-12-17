@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T17:15:27.054Z",
+  "lastUpdated": "2026-12-17T20:33:05.630Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 3,
@@ -382,6 +382,13 @@
           "icon": "fas fa-bowl-food",
           "active": false,
           "price": 12
+        },
+        {
+          "id": "shrimp-and-catfish-stew",
+          "name": "Shrimp and  Catfish Stew over Rice w/cornbread",
+          "icon": "fas fa-bowl-food",
+          "active": true,
+          "price": 16
         }
       ]
     }
