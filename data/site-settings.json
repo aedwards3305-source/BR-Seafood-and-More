@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:19:36.887Z",
+  "lastUpdated": "2026-12-21T22:45:27.132Z",
   "contact": {
     "phone": "",
     "phoneRaw": "",
@@ -58,8 +58,8 @@
   },
   "announcement": {
     "enabled": true,
-    "message": "Hello,\nChristmas Special \nSeafood Boil Bags available now for purchase  last day to place order and pay December 22nd limited orders being taken.\nOrder yours today, please call for more details 701 818 3664",
-    "type": "info",
+    "message": "Hello,\nWe will be closed on  Christmas Eve and Christmas Day we will re-open on Saturday December 26th at 5 pm - 11 pm\nChristmas Special \nSeafood Boil Bags available now for purchase  last day to place order and pay December 22nd limited orders being taken.\nOrder yours today, please call for more details 701 818 3664",
+    "type": "urgent",
     "dismissible": false
   }
 }
