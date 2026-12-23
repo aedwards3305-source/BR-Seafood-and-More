@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T22:10:57.075Z",
+  "lastUpdated": "2026-12-23T21:19:21.979Z",
   "settings": {
     "sidesIncluded": 2,
-    "extraSidePrice": 3,
+    "extraSidePrice": 4,
     "menuNote": "Extra sides available for $3 each. Prices subject to change. Ask about our daily specials!"
   },
   "categories": [
@@ -269,12 +269,6 @@
           "active": true
         },
         {
-          "id": "baked-beans",
-          "name": "Baked Beans",
-          "icon": "fas fa-seedling",
-          "active": true
-        },
-        {
           "id": "seasoned-fries",
           "name": "Seasoned Crinkle Fries",
           "icon": "fas fa-french-fries",
@@ -299,6 +293,18 @@
           "active": true
         },
         {
+          "id": "cabbage",
+          "name": "Cabbage",
+          "icon": "fas fa-bowl-food",
+          "active": true
+        },
+        {
+          "id": "baked-beans",
+          "name": "Baked Beans",
+          "icon": "fas fa-seedling",
+          "active": false
+        },
+        {
           "id": "fried-potatoes-and-onions",
           "name": "Fried Potatoes ,  Onions and Green Peppers",
           "icon": "fas fa-bowl-food",
@@ -314,12 +320,6 @@
           "id": "white-rice",
           "name": "White Rice",
           "icon": "fas fa-bowl-rice",
-          "active": false
-        },
-        {
-          "id": "cabbage",
-          "name": "Cabbage",
-          "icon": "fas fa-bowl-food",
           "active": false
         },
         {
@@ -377,18 +377,18 @@
           "price": 5
         },
         {
-          "id": "chili-homemade-w-cornbread",
-          "name": "Chili  Homemade W/Cornbread",
-          "icon": "fas fa-bowl-food",
-          "active": false,
-          "price": 12
-        },
-        {
           "id": "shrimp-and-catfish-stew",
           "name": "Shrimp and  Catfish Stew over Rice w/cornbread",
           "icon": "fas fa-bowl-food",
           "active": true,
           "price": 16
+        },
+        {
+          "id": "chili-homemade-w-cornbread",
+          "name": "Chili  Homemade W/Cornbread",
+          "icon": "fas fa-bowl-food",
+          "active": false,
+          "price": 12
         }
       ]
     }
