@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T21:38:23.332Z",
+  "lastUpdated": "2026-12-26T22:50:11.220Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -294,9 +294,9 @@
         },
         {
           "id": "green-beans",
-          "name": "Rice/Gravy",
+          "name": "Homemade Potatoe Salad",
           "icon": "fas fa-bowl-food",
-          "active": false
+          "active": true
         },
         {
           "id": "baked-beans",
