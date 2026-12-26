@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T21:20:47.747Z",
+  "lastUpdated": "2026-12-26T21:36:34.669Z",
   "contact": {
     "phone": "(701) 818-3664",
     "phoneRaw": "7018183664",
@@ -65,7 +65,7 @@
   },
   "announcement": {
     "enabled": true,
-    "message": "Hello,\nWe will be closed on  Christmas Eve and Christmas Day we will re-open on Saturday December 26th at 5 pm - 11 pm",
+    "message": "Hello,\nWe will be open today Saturday December 26th at 5 pm - 11 pm",
     "type": "urgent",
     "dismissible": false
   }
