@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T21:19:21.979Z",
+  "lastUpdated": "2026-12-26T21:34:33.658Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
@@ -74,7 +74,7 @@
         },
         {
           "id": "35pcs-enough-4-two-10-shrimp-10-catfish-nuggets-6-gator-2-fillet-whittings-4-scallops-2-frog-legs",
-          "name": "(30 pcs) Enough 4 Two Platter   10 Shrimp, 10 Catfish Nuggets, 6 Gator, 2 Fillet Whittings, 2 Oysters w/2 Large Sides",
+          "name": "(30 pcs) Enough 4 Two Platter   10 Shrimp, 10 Catfish Nuggets, 6 Gator, 2 Fillet Whittings, 2 scallops w/2 Large Sides",
           "icon": "fas fa-fish",
           "active": true,
           "description": "30 pcs of Golden Fried Seafood hand breaded with 2 Large side dishes",
@@ -84,7 +84,7 @@
         },
         {
           "id": "18-pcs-taste-it-all-platter",
-          "name": "(20 pcs)  Taste It All Platter 7 Shrimp, 7 Catfish Nuggets, 2 Gators,  2 Whitting Fillet Fish, 2 Oysters w/2 regular sides",
+          "name": "(20 pcs)  Taste It All Platter 7 Shrimp, 7 Catfish Nuggets, 2 Gators,  2 Whitting Fillet Fish, 2 scallops w/2 regular sides",
           "icon": "fas fa-fish",
           "active": true,
           "description": "7 Shrimp, 7 Catfish Nuggs,  2 Gators, Bites, and   2 Whitting Fillet Fish 2 Oysters w/2 regular sides",
@@ -96,7 +96,7 @@
           "id": "shrimp-gumbo-over-rice",
           "name": "(2) Pork Chops",
           "icon": "fas fa-plate-wheat",
-          "active": true,
+          "active": false,
           "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
           "price": 16,
           "featured": false,
@@ -287,16 +287,16 @@
           "active": true
         },
         {
-          "id": "green-beans",
-          "name": "Rice/Gravy",
-          "icon": "fas fa-bowl-food",
-          "active": true
-        },
-        {
           "id": "cabbage",
           "name": "Cabbage",
           "icon": "fas fa-bowl-food",
           "active": true
+        },
+        {
+          "id": "green-beans",
+          "name": "Rice/Gravy",
+          "icon": "fas fa-bowl-food",
+          "active": false
         },
         {
           "id": "baked-beans",
@@ -352,7 +352,7 @@
           "id": "cheeseburger-w-fries",
           "name": "Cheeseburger w/Fries",
           "icon": "fas fa-plate-wheat",
-          "active": true,
+          "active": false,
           "price": 10
         },
         {
@@ -370,18 +370,18 @@
           "price": 16
         },
         {
-          "id": "macaroni-and-cheese",
-          "name": "Macaroni and Cheese",
-          "icon": "fas fa-bowl-food",
-          "active": true,
-          "price": 5
-        },
-        {
           "id": "shrimp-and-catfish-stew",
           "name": "Shrimp and  Catfish Stew over Rice w/cornbread",
           "icon": "fas fa-bowl-food",
           "active": true,
           "price": 16
+        },
+        {
+          "id": "macaroni-and-cheese",
+          "name": "Macaroni and Cheese",
+          "icon": "fas fa-bowl-food",
+          "active": false,
+          "price": 5
         },
         {
           "id": "chili-homemade-w-cornbread",
