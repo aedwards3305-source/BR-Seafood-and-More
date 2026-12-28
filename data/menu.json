@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T22:50:11.220Z",
+  "lastUpdated": "2026-12-28T15:10:03.912Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
-    "menuNote": "Extra sides available for $3 each. Prices subject to change. Ask about our daily specials!"
+    "menuNote": "Extra sides available for $4 each. Prices subject to change. Ask about our daily specials!"
   },
   "categories": [
     {
@@ -302,7 +302,7 @@
           "id": "baked-beans",
           "name": "Baked Beans",
           "icon": "fas fa-seedling",
-          "active": false
+          "active": true
         },
         {
           "id": "fried-potatoes-and-onions",
