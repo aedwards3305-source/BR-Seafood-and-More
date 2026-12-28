@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:21:08.910Z",
+  "lastUpdated": "2026-12-28T15:30:28.751Z",
   "events": [
     {
       "id": "all-you-can-eat-fish-fry",
@@ -94,8 +94,8 @@
       "location": "6 2nd St NE Minot",
       "description": "Order your Seafood Boil Bag today for Christmas take out only\nLimted orders being taken\nFor more info call 701 818 3664",
       "icon": "fas fa-calendar-days",
-      "featured": true,
-      "active": true
+      "featured": false,
+      "active": false
     }
   ]
 }
