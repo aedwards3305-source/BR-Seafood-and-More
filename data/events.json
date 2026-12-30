@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:34:37.825Z",
+  "lastUpdated": "2026-12-29T18:26:18.587Z",
   "events": [
     {
       "id": "all-you-can-eat-fish-fry",
@@ -96,18 +96,6 @@
       "icon": "fas fa-calendar-days",
       "featured": false,
       "active": false
-    },
-    {
-      "id": "open-on-new-years-eve-from-5pm-1am",
-      "title": "Open on New Years Eve from 5pm-1am",
-      "date": "2026-12-31",
-      "endDate": "2027-01-01",
-      "time": "5pm-1am",
-      "location": "The Spot parking lot",
-      "description": "Staying open later for New Years Eve",
-      "icon": "fas fa-calendar-days",
-      "featured": true,
-      "active": true
     }
   ]
 }
