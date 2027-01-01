@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-28T15:10:03.912Z",
+  "lastUpdated": "2027-01-01T20:29:00.916Z",
   "settings": {
     "sidesIncluded": 2,
     "extraSidePrice": 4,
-    "menuNote": "Extra sides available for $4 each. Prices subject to change. Ask about our daily specials!"
+    "menuNote": "Extra sides available for $3 each. Prices subject to change. Ask about our daily specials!"
   },
   "categories": [
     {
@@ -96,9 +96,9 @@
           "id": "shrimp-gumbo-over-rice",
           "name": "(2) Pork Chops",
           "icon": "fas fa-plate-wheat",
-          "active": false,
+          "active": true,
           "description": "Fried Pork Chops tender tasty comes with 2 side dishes",
-          "price": 16,
+          "price": 14,
           "featured": false,
           "badgeText": ""
         },
@@ -287,14 +287,8 @@
           "active": true
         },
         {
-          "id": "cabbage",
-          "name": "Cabbage",
-          "icon": "fas fa-bowl-food",
-          "active": true
-        },
-        {
           "id": "green-beans",
-          "name": "Homemade Potatoe Salad",
+          "name": "Rice/Gravy",
           "icon": "fas fa-bowl-food",
           "active": true
         },
@@ -303,6 +297,18 @@
           "name": "Baked Beans",
           "icon": "fas fa-seedling",
           "active": true
+        },
+        {
+          "id": "white-rice",
+          "name": "Potatoes Salad",
+          "icon": "fas fa-bowl-rice",
+          "active": true
+        },
+        {
+          "id": "cabbage",
+          "name": "Cabbage",
+          "icon": "fas fa-bowl-food",
+          "active": false
         },
         {
           "id": "fried-potatoes-and-onions",
@@ -314,12 +320,6 @@
           "id": "grits-home-made-and-creamy",
           "name": "Grits Home made and creamy",
           "icon": "fas fa-bowl-food",
-          "active": false
-        },
-        {
-          "id": "white-rice",
-          "name": "White Rice",
-          "icon": "fas fa-bowl-rice",
           "active": false
         },
         {
@@ -359,21 +359,21 @@
           "id": "seafood-boil-hot-and-spicey",
           "name": "Seafood  Shrimp Boil Hot and Spicy",
           "icon": "fas fa-shrimp",
-          "active": true,
+          "active": false,
           "price": 32
         },
         {
           "id": "shrimp-gumbo-w-cornbread",
           "name": "Shrimp Gumbo W/Cornbread",
           "icon": "fas fa-bowl-food",
-          "active": true,
+          "active": false,
           "price": 16
         },
         {
           "id": "shrimp-and-catfish-stew",
           "name": "Shrimp and  Catfish Stew w/cornbread",
           "icon": "fas fa-bowl-food",
-          "active": true,
+          "active": false,
           "price": 16
         },
         {
